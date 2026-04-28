@@ -1,0 +1,530 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="">
+    <meta name="author" content="Mark Otto, Jacob Thornton, and Bootstrap contributors">
+    <meta name="generator" content="Hugo 0.101.0">
+    <title>Kantin Kita</title>
+
+    <link rel="canonical" href="https://getbootstrap.com/docs/5.2/examples/album/">
+    <link href="assets/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- css -->
+    <link rel="stylesheet" href="style-thumbnail.css">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- animation -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Sofia">
+  </head>
+<body>
+    
+<header>
+  <div class="collapse bg-dark" id="navbarHeader">
+    <div class="container">
+      <div class="row">
+        <div class="col-sm-8 col-md-7 py-4">
+          <h4 class="text-white">About</h4>
+          <p class="text-muted">Projek ini dibuat oleh Beauty Ariananta siswi XI-A. Pada projek ini kami membuat menu best seller pada kantin SMA Negeri 1 Sragen. Projek ini dibuat dengan HTML, CSS, dan JS menggunakan Sublime Text dengan tamplate dari Bootstrap serta bimbingan dari Ibu Wahid. </p>
+        </div>
+        <div class="col-sm-4 offset-md-1 py-4">
+          <h4 class="text-white">Contact</h4>
+          <ul class="list-unstyled">
+            <li><a href="https://www.instagram.com/alfanantaa/=" class="text-white">Follow on Instagram</a></li>
+            <li><a href="https://web.whatsapp.com/" class="text-white">Chat on Whatsapp</a></li>
+            <li><a href="https://www.sman1sragen.sch.id/" class="text-white">Our School </a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="navbar navbar-dark bg-dark shadow-sm">
+    <div class="container">
+      <a href="#" class="navbar-brand d-flex align-items-center">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" aria-hidden="true" class="me-2" viewBox="0 0 24 24"><path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"/><circle cx="12" cy="13" r="4"/></svg>
+        <strong>MENU</strong>
+      </a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarHeader" aria-controls="navbarHeader" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="py-5 text-center container-fluid hero">
+    <div class="row py-lg-5">
+      <div class="col-lg-6 col-md-8 mx-auto">
+        <h1 class="animate__animated animate__rubberBand text-white kakubar">Kantin Kita</h1>
+        <p class="lead text-white">Kantin Kita menyediakan banyak makanan ringan maupun berat. Bukan hanya makanan, berbagai minuman botolan juga tersedia pada Kantin Kita. Disini kami hanya menampilkan beberapa makanan/minuman yang best Seller.</p>
+        <p>
+          <a href="modal-pesan.html" class="btn btn-warning my-2" data-bs-toggle="modal" data-bs-target="#penjualModal">Jadi Penjual!</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <div class="album py-5 bg-warning">
+    <div class="container">
+
+      <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+        <div class="col">
+          <div class="card shadow-sm">
+            <div class="thumbnail"></div>
+
+            <div class="card-body">
+              <p class="card-text">Risol adalah makanan ringan berbentuk gulungan yang terbuat dari kulit tipis berbahan tepung terigu, diisi dengan berbagai isian menghasilkan tekstur renyah di luar dan lembut di dalam.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modalRisol">Lihat Detail</button>
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#ModalToggle">Masukkan keranjang</button>
+                </div>
+                <small class="text-muted">Rp 2.500,00</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card shadow-sm">
+            <div class="thumbnail-dua"></div>
+
+            <div class="card-body">
+              <p class="card-text">Piscok lumer. Makanan yang dasarnya di goreng ini memiliki isian pisang dan coklat yang tidak pelit dibalut dengan kulit lumpia yang digoreng renyah.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modalPiscok">Lihat Detail</button>
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#ModalToggle">Masukkan keranjang</button>
+                </div>
+                <small class="text-muted">Rp 2.000,00</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card shadow-sm">
+            <div class="thumbnail-tiga"></div>
+
+            <div class="card-body">
+              <p class="card-text">Es lilin dengan banyak pilihan rasa membuat es lilin memiliki banyak peminat. Es ini memiliki rasa yang manis dan menyegarkan. Tentu dengan harga yang murah.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modalEsLilin">Lihat Detail</button>
+                 <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#ModalToggle">Masukkan keranjang</button>
+                </div>
+                <small class="text-muted">Rp 1.000,00</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm">
+            <div class="thumbnail-empat"></div>
+
+            <div class="card-body">
+              <p class="card-text">Nasi goreng telur. Nasi Goreng yang memiliki rasa pedas dengan taburan bawang goreng tentu laris dengan harga yang murah.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modalNasgor">Lihat Detail</button>
+                 <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#ModalToggle">Masukkan keranjang</button>
+                </div>
+                <small class="text-muted">Rp 7.000,00</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card shadow-sm">
+            <div class="thumbnail-lima"></div>
+
+            <div class="card-body">
+              <p class="card-text">Donat dengan bermacam taburan rasa yang dijual satuan pada plastik. Makanan yang mengenyangkan ini memiliki banyak peminat.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                    <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modalDonat">Lihat Detail</button>
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#ModalToggle">Masukkan keranjang</button>
+                </div>
+                <small class="text-muted">Rp 3.000,00</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card shadow-sm">
+            <div class="thumbnail-enam"></div>
+
+            <div class="card-body">
+              <p class="card-text">Martabak Manis Mini memiliki banyak pilihan rasa yang tidak hanya 1 toping diatasnya, melainkan di mix dengan rasa lain.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                   <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modalMartabak">Lihat Detail</button>
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#ModalToggle">Masukkan keranjang</button>
+                </div>
+                <small class="text-muted">Rp 2.000,00</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="col">
+          <div class="card shadow-sm">
+           <div class="thumbnail-tujuh"></div>
+
+            <div class="card-body">
+              <p class="card-text">Ichi Ocha ini juga memiliki banyak peminat karena rasa teh yang manis dan menyegarkan karena dingin.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                   <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modalMinum">Lihat Detail</button>
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#ModalToggle">Masukkan keranjang</button>
+                </div>
+                <small class="text-muted">Rp 3.000,00</small>
+              </div>
+            </div>
+          </div>
+        </div>
+
+
+        <div class="col">
+          <div class="card shadow-sm">
+           <div class="thumbnail-delapan"></div>
+
+            <div class="card-body">
+              <p class="card-text">Dzakiya adalah minuman yang dingin dan segar. Menjadi best seller karena minuman yang harganya terjangkau.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modalDzakiya">Lihat Detail</button>
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#ModalToggle">Masukkan keranjang</button>
+                </div>
+                <small class="text-muted">Rp 2.500,00</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="col">
+          <div class="card shadow-sm">
+            <div class="thumbnail-sembilan"></div>
+
+            <div class="card-body">
+              <p class="card-text">Nasi Ayam Sambal Matah. Rasa ayam yang gurih dibantu dengan sambal yang fresh membuat makanan ini menjadi best seller.</p>
+              <div class="d-flex justify-content-between align-items-center">
+                <div class="btn-group">
+                  <button type="button" class="btn btn-sm btn-outline-secondary" data-bs-toggle="modal" data-bs-target="#modalAyam">Lihat Detail</button>
+                  <button type="button" class="btn btn-sm btn-outline-success" data-bs-toggle="modal" data-bs-target="#ModalToggle">Masukkan keranjang</button>
+                </div>
+                <small class="text-muted">Rp 7.000,00</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</main>
+
+<footer class="text-muted py-5">
+  <div class="container">
+    <p class="float-end mb-1">
+      <a href="#">Back to top</a>
+    </p>
+    <p class="mb-1">Kantin Kita &copy; copyright by KantinSmansa</p>
+  </div>
+</footer>
+
+<!-- <div id="exampleModal" class="modal fade" tabindex="-1" aria-labelledby="exampleModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content"></div>
+  </div>
+</div> -->
+
+<!-- Modal Jadi Penjual -->
+<div class="modal fade" id="penjualModal" tabindex="-1" aria-labelledby="penjualModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalLabel">Jadi Penjual</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="mb-3">
+          <label for="namaPenjual" class="form-label">Nama Penjual</label>
+          <input type="text" class="form-control" id="namaPenjual" placeholder="Nama Penjual...">
+        </div>
+        <div class="mb-3">
+          <label for="jenisBarang" class="form-label">Jenis Barang</label>
+          <select class="form-select" aria-label="Default select example">
+            <option selected>pilih--</option>
+            <option value="1">Makanan</option>
+            <option value="2">Minuman</option>
+            <option value="2">Barang</option>
+          </select>
+        </div>
+        <div class="mb-3">
+          <label for="namaMakanan" class="form-label">Nama Makanan</label>
+          <input type="text" class="form-control" id="namaMakanan" placeholder="Nama Makanan...">
+        </div>
+        <div class="mb-3">
+          <label for="harga" class="form-label">Harga</label>
+          <input type="range" class="form-range" min="0" max="9" step="1" id="harga">
+          <div class="d-flex justify-content-between align-items-center">
+            <div>1000</div>
+            <div>2000</div>
+            <div>3000</div>
+            <div>4000</div>
+            <div>5000</div>
+            <div>6000</div>
+            <div>7000</div>
+            <div>8000</div>
+            <div>9000</div>
+            <div>10000</div>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        <button type="button" class="btn btn-primary" data-bs-target="#daftarModalToggle" data-bs-toggle="modal">Daftar Sekarang</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- berhasil daftar jadi penjual -->
+
+    <div class="modal fade" id="daftarModalToggle" aria-hidden="true" aria-labelledby="exampleModalToggleLabel2" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered">
+        <div class="modal-content">
+          <div class="modal-header">
+           
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body">
+            Pendaftaranmu berhasil! <i class="bi bi-check-circle-fill"></i>
+          </div>
+          <div class="modal-footer">
+            <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+<!-- Modal Produk-->
+<div class="modal fade" id="modalRisol" tabindex="-1" aria-labelledby="produkModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="produkModalLabel">Risol Mayo</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/risol.jpg" width="100%" alt="">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+       
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalPiscok" tabindex="-1" aria-labelledby="produkModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="produkModalLabel">Piscok Lumer</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/Piscok.jpg" width="100%" alt="">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalEsLilin" tabindex="-1" aria-labelledby="produkModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="produkModalLabel">Es Lilin Pelangi</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/es-lilinn.jpg" width="100%" alt="">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+        
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalNasgor" tabindex="-1" aria-labelledby="produkModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="produkModalLabel">Nasgor Telur</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/nasgor.jpg" width="100%" alt="">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalDonat" tabindex="-1" aria-labelledby="produkModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="produkModalLabel">Donat Warna-Warni</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/donat.jpg" width="100%" alt="">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalMartabak" tabindex="-1" aria-labelledby="produkModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="produkModalLabel">Martabak Mini Macam-Macam Rasa</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/martabak.jpg" width="100%" alt="">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+       
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalMinum" tabindex="-1" aria-labelledby="produkModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="produkModalLabel">Ichi Ocha</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/ichi-ocha.jpeg" width="100%" alt="">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalDzakiya" tabindex="-1" aria-labelledby="produkModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="produkModalLabel">Dzakiya Andalan</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/dzakiya.jpg" width="100%" alt="">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalAyam" tabindex="-1" aria-labelledby="produkModalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="produkModalLabel">Ayam Sambal Matah</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <img src="img/ayam.jpg" width="100%" alt="">
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+       
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ceklis -->
+<div class="modal fade" id="ModalToggle" aria-hidden="true" aria-labelledby="exampleModalToggleLabel" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="exampleModalToggleLabel">Jumlah Pesanan</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <div class="mb-3">
+          <label for="jenisBarang" class="form-label">Jumlah</label>
+          <select id="jmlMakanan" class="form-select selectpicker" aria-label="Default select example">
+            <option value="default" selected="selected">pilih--</option>
+            <option value="1">1</option>
+            <option value="2">2</option>
+            <option value="2">3</option>
+            <option value="2">4</option>
+            <option value="2">5</option>
+          </select>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" data-bs-target="#exampleModalToggle2" data-bs-toggle="modal">Lanjut</button>
+      </div>
+    </div>
+  </div>
+</div>
+<div class="modal fade" id="exampleModalToggle2" aria-hidden="true" aria-labelledby="exampleModalToggleLabel2" tabindex="-1">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+       
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        Yeay! barangmu berhasil ditambahkan!
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+    <script src="assets/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      $("#jmlMakanan").val('default').selectpicker("refresh");
+    </script> 
+      
+  </body>
+</html>
+

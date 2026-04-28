@@ -1,0 +1,92 @@
+.thumbnail {
+	background-image: url("img/risol.jpg");
+	background-size: cover;
+	/*background-position: 0 -40px;*/
+	height: 220px;
+	overflow: hidden;
+	border-radius: 5px;
+}
+
+.thumbnail-dua {
+	background-image: url("img/piscok.jpg");
+	background-size: cover;
+	background-position: 0 -60px;
+	height: 220px;
+	overflow: hidden;
+	border-radius: 5px;
+}
+
+.thumbnail-tiga {
+	background-image: url("img/es-lilinn.jpg");
+	background-size: cover;
+	background-position: 0 -40px;
+	height: 220px;
+	overflow: hidden;
+	border-radius: 5px;
+}
+
+.thumbnail-empat {
+	background-image: url("img/nasgor.jpg");
+	background-size: cover;
+	background-position: 0 -20px;
+	height: 220px;
+	overflow: hidden;
+	border-radius: 5px;
+}
+
+.thumbnail-lima {
+	background-image: url("img/donat.jpg");
+	background-size: cover;
+	background-position: 0 0px;
+	height: 220px;
+	overflow: hidden;
+	border-radius: 5px;
+}
+
+.thumbnail-enam {
+	background-image: url("img/martabak.jpg");
+	background-size: cover;
+	background-position: 0 -10px;
+	height: 220px;
+	overflow: hidden;
+	border-radius: 5px;
+}
+
+.thumbnail-tujuh {
+	background-image: url("img/ichi-ocha.jpeg");
+	background-size: cover;
+	background-position: 0 -30px;
+	height: 220px;
+	overflow: hidden;
+	border-radius: 5px;
+}
+
+.thumbnail-delapan {
+	background-image: url("img/dzakiya.jpg");
+	background-size: cover;
+	background-position: 0 -50px;
+	height: 220px;
+	overflow: hidden;
+	border-radius: 5px;
+}
+
+.thumbnail-sembilan {
+	background-image: url("img/ayam.jpg");
+	background-size: cover;
+	background-position: 0 -20px;
+	height: 220px;
+	overflow: hidden;
+	border-radius: 5px;
+}
+
+.hero {
+	background-image: url("img/bg3.jpeg");
+	background-size: cover;
+	background-position: 0 -55px;
+	overflow: hidden;
+	border-radius: 5px;
+}
+
+.kakubar {
+	font-family: Sofia;
+}
